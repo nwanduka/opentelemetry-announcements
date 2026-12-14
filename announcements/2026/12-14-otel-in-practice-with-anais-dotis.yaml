@@ -1,0 +1,36 @@
+image: OTiP-Anais-Dotis-OCG.png
+alt: OTel in Practice with Anais Dotis, December 15, 8 AM PST
+
+# First post: sent to all channels when the pull request is merged.
+subject: "OTel in Practice: What GenAI Telemetry Actually Looks Like in Production"
+skip: [linkedin]
+text: |
+  The OTel GenAI semantic conventions exist. How consistently are they used in practice?
+
+  Tomorrow, Anais Dotis shares a field report on normalizing GenAI telemetry across SDKs, frameworks, and providers, at OTel in Practice.
+
+  📅 Dec 15 · 11 AM EST / 4 PM GMT / 5 PM WAT
+  🔗 https://ocgroups.dev/cncf/group/opentelemetry-live/event/dddwesm
+
+groupsio: |
+  Join us tomorrow for the next OTel in Practice session: What GenAI Telemetry Actually Looks Like in Production, with Anais Dotis.
+
+  The OpenTelemetry GenAI semantic conventions exist, but that's not the same as the ecosystem agreeing on them.
+  Anais shares a field report from building a normalization layer for GenAI telemetry.
+  It takes spans from different instrumentation SDKs, orchestration frameworks, and model providers and produces a single consistent shape you can query.
+  The session covers what breaks, why a correct spec doesn't solve the problem on its own, and how to structure it so that it stays manageable.
+  
+  When: Tuesday, December 15, 2026
+  8:00 AM PST / 11:00 AM EST / 4:00 PM GMT / 5:00 PM CET / 9:30 PM IST
+
+  Register: https://ocgroups.dev/cncf/group/opentelemetry-live/event/dddwesm
+
+
+# Follow-ups: scheduled in Buffer when the pull request is merged.
+follow_ups:
+  - publish_at: "2026-12-15T15:00:00Z"
+    text: |
+      Starting in 1 hour: OTel in Practice, What GenAI Telemetry Actually Looks Like in Production, with Anais Dotis.
+      A field report on normalizing GenAI telemetry from different SDKs, frameworks, and providers into one queryable shape.
+
+      Register: https://ocgroups.dev/cncf/group/opentelemetry-live/event/dddwesm

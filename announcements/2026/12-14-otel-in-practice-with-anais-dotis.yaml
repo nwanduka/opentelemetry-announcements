@@ -3,6 +3,7 @@ alt: OTel in Practice with Anais Dotis, December 15, 8 AM PST
 
 # First post: sent to all channels when the pull request is merged.
 subject: "OTel in Practice: What GenAI Telemetry Actually Looks Like in Production"
+skip: [linkedin]
 text: |
   The OTel GenAI semantic conventions exist. How consistently are they used in practice?
 
